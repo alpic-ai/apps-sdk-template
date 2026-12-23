@@ -1,8 +1,8 @@
 {
   "skills": {
     "chatgpt-app-builder": {
-      "commit": "826ab29bff44b35920d862c595d3f6e24a02a70c",
-      "computedHash": "c3201cd06845f48e679a4dc5abe89e35ee137f00f6d0dc2256a5e01e9cd4f4e1",
+      "commit": "a1e7c07e074b520d3002e162f1a7fae83b798d0f",
+      "computedHash": "b7fbaaec27aee7d8efd143ee31d206604849ffe643a38e68c6d8fc313a072848",
       "installMode": "copy",
       "skillPath": "skills/chatgpt-app-builder/SKILL.md",
       "source": "alpic-ai/skybridge",
