@@ -1,7 +1,7 @@
 {
   "skills": {
     "chatgpt-app-builder": {
-      "commit": "a1e7c07e074b520d3002e162f1a7fae83b798d0f",
+      "commit": "701f5f3ca447497c03ed32179f60180a0598a7b1",
       "computedHash": "b7fbaaec27aee7d8efd143ee31d206604849ffe643a38e68c6d8fc313a072848",
       "installMode": "copy",
       "skillPath": "skills/chatgpt-app-builder/SKILL.md",
